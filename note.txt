@@ -1,0 +1,15 @@
+
+currently code developed for squatting pose estimation it is recognizing the position by pointing hip knee ankle 
+says the number of repetations of exercises give the alert for wrong pose and says the angle range.
+
+
+Exercises You Can Add
+Beyond squats, the existing prototype can be programmed to monitor these common physiotherapy exercises:
+
+Lunges: The system can track the depth of the leading knee and the alignment of the trailing knee to ensure proper form and balance.
+
+Leg Extensions: By analyzing the knee angle while a patient is seated, the system can verify if they are reaching full extension (0°) and returning to a 90° resting position.
+
+Knee Lifts / High Knees: You can measure the elevation of the hip and knee relative to the floor to ensure the patient is meeting the required height for hip flexor strengthening.
+
+Straight Leg Raises: The system can monitor the angle at the hip while keeping the knee locked at 180° to ensure the leg remains straight during the lift.

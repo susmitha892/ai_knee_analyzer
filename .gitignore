@@ -1,0 +1,16 @@
+# Environments
+venv/
+.venv/
+env/
+ENV/
+n_env/
+*.bak
+*.pyc
+__pycache__/
+
+# Large ML files (optional, but recommended if you have them)
+*.pkl
+*.h5
+*.onnx
+*.pt
+*.pth
